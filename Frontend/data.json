@@ -1,0 +1,247 @@
+{
+  "barangay": [
+    {
+      "id": "38",
+      "name": "Gogon",
+      "bio": " Lorem Ipsum",
+      "logo": "",
+      "content": "",
+      "contact": "09347829127",
+      "address": "Brgy 38. Gogon Legazpi City Albay 4500",
+      "sanggunian": [
+        {
+          "id": 1,
+          "name": "Severo Eddie Talon Costales",
+          "position": "Baranggay Chairman",
+          "availability": true
+        },
+        {
+          "id": 2,
+          "name": "jonah garcia Galit Olarte",
+          "position": "Baranggay Secretary",
+          "availability": true
+        },
+        {
+          "id": 3,
+          "name": "Devonte Cason Tawan",
+          "position": "Baranggay Treasurer",
+          "availability": false
+        },
+        {
+          "id": 4,
+          "name": "Juan Dela Cruz",
+          "position": "Baranggay Tanod",
+          "availability": true
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Sagmin",
+      "bio": " Lorem Ipsum Sagmin",
+      "logo": "http://bdp.bgas-phil.net/home_images/1227/122715541753172627.jpeg?1554175331",
+      "content": "",
+      "contact": "09347829127",
+      "address": "Brgy 38. Gogon Legazpi City Albay 4500",
+      "sanggunian": [
+        {
+          "id": 1,
+          "name": "Juan Dela Cruz",
+          "position": "Baranggay Chairman",
+          "availability": true
+        },
+        {
+          "id": 2,
+          "name": "Leonor Custodio",
+          "position": "Baranggay Secretary",
+          "availability": true
+        },
+        {
+          "id": 3,
+          "name": "Ella Revano",
+          "position": "Baranggay Treasurer",
+          "availability": false
+        },
+        {
+          "id": 4,
+          "name": "Joel Tolentino",
+          "position": "Baranggay Tanod",
+          "availability": true
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "name": "Rizal",
+      "bio": "To enhance the right of the people in to a balanced ecology and to promote sustainable environment.",
+      "logo": " ",
+      "content": "",
+      "contact": "09347829127",
+      "address": " ",
+      "sanggunian": [
+        {
+          "id": 1,
+          "name": "Nick Espanola",
+          "position": "Baranggay Chairman",
+          "availability": true
+        },
+        {
+          "id": 2,
+          "name": "Kevin Abril",
+          "position": "Baranggay Secretary",
+          "availability": true
+        },
+        {
+          "id": 3,
+          "name": "Lance Herschel",
+          "position": "Baranggay Treasurer",
+          "availability": false
+        },
+        {
+          "id": 4,
+          "name": "Jene Robert Belgica",
+          "position": "Baranggay Tanod",
+          "availability": true
+        }
+      ]
+    },
+    {
+      "id": "47",
+      "name": "Arimbay",
+      "bio": "Even If You Think You Might Lose, You'll Be Fine As Long As You Don't Give Up. Surpass Your Limits.",
+      "content": "testing",
+      "logo": null,
+      "contact": "09123456789",
+      "address": "Brgy 47 Arimbay Legazpi City 4500"
+    },
+    {
+      "id": "10",
+      "name": "Cabugao",
+      "bio": "Its population as determined by the 2020 Census was 514.",
+      "content": "Lorem ipsum",
+      "logo": null,
+      "contact": "09417584993",
+      "address": "Brgy 10 Cabugao Legazpi City Albay 4500"
+    },
+    {
+      "id": "11",
+      "name": "Maoyod Poblacion",
+      "bio": "Its population as determined by the 2020 Census was 1,352",
+      "content": "Lorem Ipsum",
+      "logo": null,
+      "contact": "09223664721",
+      "address": "Brgy 11 Maoyod Poblacion Legazpi City Albay 4500"
+    },
+    {
+      "id": "12",
+      "name": "Tula-Tula",
+      "bio": "Its population as determined by the 2020 Census was 2,330. x",
+      "content": "",
+      "logo": null,
+      "contact": "09773452173",
+      "address": "Brgy 12 Tula-Tula Legazpi City Albay 4500"
+    }
+  ],
+  "post": [
+    {
+      "id": 1,
+      "userId": "1",
+      "timestamp": 7,
+	  "like":"10",
+      "title": "Lorem Ipsum",
+      "imageUrl": "https://picsum.photos/id/1/200/300",
+      "baranggay": "Brgy 38 - Gogon"
+    },
+    {
+      "id": 2,
+      "userId": "2",
+      "timestamp": 10,
+	  "like":"104",
+      "title": "welcome to the family!",
+      "imageUrl": "https://picsum.photos/id/237/536/354",
+      "baranggay": "Brgy 38 - Gogon"
+    },
+    {
+      "id": 3,
+      "userId": "1",
+      "timestamp": 46,
+	  "like":"34",
+      "title": "Coming Soon!!",
+      "imageUrl": "https://picsum.photos/id/1060/590/354?blur=2",
+      "baranggay": "Brgy 38 - Gogon"
+    },
+    {
+      "id": 4,
+      "userId": "2",
+      "timestamp": 7,
+	  "like":"2",
+      "title": "Lorem Ipsum",
+      "imageUrl": "https://picsum.photos/id/1/200/300",
+      "baranggay": "Brgy 38 - Gogon"
+    }
+  ],
+  "admin": [
+    {
+     "name": "",
+	 "email": "",
+	 "contacts":""
+    }
+  ],
+  "accounts": [
+    {
+      "id": 1,
+      "email": "admin@gmail.com",
+      "password": "admin123",
+      "userType": "admin",
+      "isLoggedIn": " "
+    },
+    {
+      "id": 2,
+      "email": "user@gmail.com",
+      "password": "user123",
+      "userType": "user",
+      "isLoggedIn": ""
+    },
+    {
+      "id": 3,
+      "email": "mainAdmin@gmail.com",
+      "password": "mAdmin1234",
+      "userType": "main admin",
+      "isLoggedIn": ""
+    }
+  ],
+  "request": [
+    {
+      "id": 1,
+      "requestId": "OB042522DIBC19",
+      "type": "Barangay Clearance",
+      "purpose": "OJT",
+      "pick_up_date": "April 25, 2022",
+      "status": "PENDING"
+    },
+    {
+      "id": 2,
+      "requestId": "OB042522DIBR10",
+      "type": "Barangay Residency",
+      "purpose": "Scholarship",
+      "pick_up_date": "April 25, 2022",
+      "status": "READY FOR PICKUP"
+    },
+    {
+      "id": 3,
+      "requestId": "OB042522DIBR10",
+      "type": "Barangay Residency",
+      "purpose": "Scholarship",
+      "pick_up_date": "April 30, 2022",
+      "status": "REJECTED"
+    },
+    {
+      "id": 4,
+      "requestId": "OB042522DIBR10",
+      "type": "Barangay Residency",
+      "purpose": "Scholarship",
+      "pick_up_date": "April 28, 2022",
+      "status": "READY FOR PICKUP"
+    }
+  ]
+}

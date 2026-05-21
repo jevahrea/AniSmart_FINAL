@@ -1,0 +1,422 @@
+[
+	{
+		"id": 1,
+		"name": "em's barrio",
+		"lat": 13.1476,
+		"lng": 123.7292
+	},
+	{
+		"id": 2,
+		"name": "em's barrio south",
+		"lat": 13.1424,
+		"lng": 123.7247
+	},
+	{
+		"id": 3,
+		"name": "em's barrio east",
+		"lat": 13.1444,
+		"lng": 123.7296
+	},
+	{
+		"id": 4,
+		"name": "sagpon poblacion ",
+		"lat": 13.1415,
+		"lng": 123.7292
+	},
+	{
+		"id": 5,
+		"name": "sagmin poblacion ",
+		"lat": 13.141,
+		"lng": 123.7312
+	},
+	{
+		"id": 6,
+		"name": "banadero poblacion",
+		"lat": 13.14,
+		"lng": 123.7295
+	},
+	{
+		"id": 7,
+		"name": "bano",
+		"lat": 13.1399,
+		"lng": 123.7337
+	},
+	{
+		"id": 8,
+		"name": "bagumbayan",
+		"lat": 13.1423,
+		"lng": 123.7346
+	},
+	{
+		"id": 9,
+		"name": "pinaric",
+		"lat": 13.1382,
+		"lng": 123.7314
+	},
+	{
+		"id": 10,
+		"name": "cabugao",
+		"lat": 13.1378,
+		"lng": 123.7329
+	},
+	{
+		"id": 11,
+		"name": "maoyod",
+		"lat": 13.1357,
+		"lng": 123.732
+	},
+	{
+		"id": 12,
+		"name": "tulatula",
+		"lat": 13.1345,
+		"lng": 123.7334
+	},
+	{
+		"id": 13,
+		"name": "ilawod west poblacion",
+		"lat": 13.1372,
+		"lng": 123.7346
+	},
+	{
+		"id": 14,
+		"name": "ilawod poblacion",
+		"lat": 13.1372,
+		"lng": 123.7361
+	},
+	{
+		"id": 15,
+		"name": "ilawod east poblacion",
+		"lat": 13.1365,
+		"lng": 123.7404
+	},
+	{
+		"id": 16,
+		"name": "kawit washington",
+		"lat": 13.1439,
+		"lng": 123.7376
+	},
+	{
+		"id": 17,
+		"name": "rizal",
+		"lat": 13.1422,
+		"lng": 123.7405
+	},
+	{
+		"id": 18,
+		"name": "cabangan west",
+		"lat": 13.1413,
+		"lng": 123.7439
+	},
+	{
+		"id": 19,
+		"name": "cabangan",
+		"lat": 13.1404,
+		"lng": 123.7469
+	},
+	{
+		"id": 20,
+		"name": "cabangan east",
+		"lat": 13.1415,
+		"lng": 123.749
+	},
+	{
+		"id": 21,
+		"name": "binanuahan west",
+		"lat": 13.141,
+		"lng": 123.7503
+	},
+	{
+		"id": 22,
+		"name": "binanuahan east",
+		"lat": 13.1393,
+		"lng": 123.7522
+	},
+	{
+		"id": 23,
+		"name": "imperial court",
+		"lat": 13.1411,
+		"lng": 123.7527
+	},
+	{
+		"id": 24,
+		"name": "rizal st",
+		"lat": 13.1437,
+		"lng": 123.7527
+	},
+	{
+		"id": 25,
+		"name": "lapulapu",
+		"lat": 13.145,
+		"lng": 123.7535
+	},
+	{
+		"id": 26,
+		"name": "dinagaan",
+		"lat": 13.1466,
+		"lng": 123.7541
+	},
+	{
+		"id": 27,
+		"name": "victory village south",
+		"lat": 13.1432,
+		"lng": 123.7577
+	},
+	{
+		"id": 28,
+		"name": "victory village north",
+		"lat": 13.1447,
+		"lng": 123.7557
+	},
+	{
+		"id": 29,
+		"name": "Sabang",
+		"lat": 13.1466,
+		"lng": 123.7562
+	},
+	{
+		"id": 30,
+		"name": "Pigcale",
+		"lat": 13.1475,
+		"lng": 123.7552
+	},
+	{
+		"id": 31,
+		"name": "Centro Baybay",
+		"lat": 13.149,
+		"lng": 123.7547
+	},
+	{
+		"id": 32,
+		"name": "San Roque",
+		"lat": 13.1529,
+		"lng": 123.7543
+	},
+	{
+		"id": 33,
+		"name": "PNR Penarada",
+		"lat": 13.153,
+		"lng": 123.7522
+	},
+	{
+		"id": 34,
+		"name": "Orosite",
+		"lat": 13.1498,
+		"lng": 123.7507
+	},
+	{
+		"id": 35,
+		"name": "Tinago",
+		"lat": 13.1456,
+		"lng": 123.752
+	},
+	{
+		"id": 36,
+		"name": "Kapantawan",
+		"lat": 13.1461,
+		"lng": 123.7497
+	},
+	{
+		"id": 37,
+		"name": "Bitano",
+		"lat": 13.1465,
+		"lng": 123.747
+	},
+	{
+		"id": 38,
+		"name": "Gogon",
+		"lat": 13.1559,
+		"lng": 123.747
+	},
+	{
+		"id": 39,
+		"name": "Bonot",
+		"lat": 13.1592,
+		"lng": 123.7512
+	},
+	{
+		"id": 40,
+		"name": "Cruzada",
+		"lat": 13.1559,
+		"lng": 123.7354
+	},
+	{
+		"id": 41,
+		"name": "Bogtong",
+		"lat": 13.1605,
+		"lng": 123.7344
+	},
+	{
+		"id": 42,
+		"name": "Rawis",
+		"lat": 13.1706,
+		"lng": 123.7517
+	},
+	{
+		"id": 43,
+		"name": "Tamaoyan",
+		"lat": 13.1731,
+		"lng": 123.7406
+	},
+	{
+		"id": 44,
+		"name": "Pawa",
+		"lat": 13.1742,
+		"lng": 123.7315
+	},
+	{
+		"id": 45,
+		"name": "Dita",
+		"lat": 13.179,
+		"lng": 123.7398
+	},
+	{
+		"id": 46,
+		"name": "San Joaqin",
+		"lat": 13.1798,
+		"lng": 123.7432
+	},
+	{
+		"id": 47,
+		"name": "Arimbay",
+		"lat": 13.1856,
+		"lng": 123.7536
+	},
+	{
+		"id": 48,
+		"name": "Bagong Abre",
+		"lat": 13.1884,
+		"lng": 123.7395
+	},
+	{
+		"id": 49,
+		"name": "Bigaa",
+		"lat": 13.1942,
+		"lng": 123.7549
+	},
+	{
+		"id": 50,
+		"name": "Padang",
+		"lat": 13.2087,
+		"lng": 123.7546
+	},
+	{
+		"id": 51,
+		"name": "Buyuan",
+		"lat": 13.2045,
+		"lng": 123.7415
+	},
+	{
+		"id": 52,
+		"name": "Matanag",
+		"lat": 13.1952,
+		"lng": 123.7331
+	},
+	{
+		"id": 53,
+		"name": "Bonga",
+		"lat": 13.1882,
+		"lng": 123.7277
+	},
+	{
+		"id": 54,
+		"name": "Mabinit",
+		"lat": 13.1846,
+		"lng": 123.7174
+	},
+	{
+		"id": 55,
+		"name": "Estanza",
+		"lat": 13.1224,
+		"lng": 123.7292
+	},
+	{
+		"id": 56,
+		"name": "Taysan",
+		"lat": 13.116,
+		"lng": 123.7437
+	},
+	{
+		"id": 57,
+		"name": "DapDap",
+		"lat": 13.1403,
+		"lng": 123.7595
+	},
+	{
+		"id": 58,
+		"name": "Buragwis",
+		"lat": 13.1364,
+		"lng": 123.7541
+	},
+	{
+		"id": 59,
+		"name": "Puro",
+		"lat": 13.134,
+		"lng": 123.7625
+	},
+	{
+		"id": 60,
+		"name": "Lamba",
+		"lat": 13.1214,
+		"lng": 123.7794
+	},
+	{
+		"id": 61,
+		"name": "Maslog",
+		"lat": 13.1028,
+		"lng": 123.7705
+	},
+	{
+		"id": 62,
+		"name": "Homapon",
+		"lat": 13.091,
+		"lng": 123.74
+	},
+	{
+		"id": 63,
+		"name": "Mariawa",
+		"lat": 13.0961,
+		"lng": 123.7248
+	},
+	{
+		"id": 64,
+		"name": "Bagacay",
+		"lat": 13.0747,
+		"lng": 123.7536
+	},
+	{
+		"id": 65,
+		"name": "Imalnod",
+		"lat": 13.0638,
+		"lng": 123.7246
+	},
+	{
+		"id": 66,
+		"name": "Banquerohan",
+		"lat": 13.0556,
+		"lng": 123.7472
+	},
+	{
+		"id": 67,
+		"name": "Bariis",
+		"lat": 13.0224,
+		"lng": 123.7449
+	},
+	{
+		"id": 68,
+		"name": "San Francisco",
+		"lat": 13.0377,
+		"lng": 123.7842
+	},
+	{
+		"id": 69,
+		"name": "Buenavista",
+		"lat": 13.0484,
+		"lng": 123.8065
+	},
+	{
+		"id": 70,
+		"name": "Cagbacong",
+		"lat": 13.0081,
+		"lng": 123.7854
+	}
+]

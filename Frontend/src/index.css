@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+	height: 100%;
+	/* background-color: #f9f9f9; */
+	background-color: #f0f2f5;
+	/* #f0f2f5 */
+}
+/* h1,
+h2,
+h3,
+h4 {
+	font-family: "Raleway", sans-serif;
+} */
+
+/* svg {
+	stroke-width: 1 !important;
+} */
+
+.leaflet-container {
+	height: 200px;
+}
+
+.MuiTypography-root,
+p,
+label,
+button,
+input,
+a,
+h1,
+h2,
+h3,
+h4,
+.MuiAvatar-root,
+.MuiStepLabel-label,
+.MuiStepIcon-text,
+legend,
+button,
+table td,
+table th,
+textarea {
+	font-family: "Poppins", sans-serif !important;
+}
+
+.ql-picker-label svg {
+	width: 15px !important;
+}
+
+/* .narrative-container .ql-editor {
+	padding: 0;
+	font-size: 9px;
+} */
+
+.fslightbox-fade-out-strong {
+	animation: none !important;
+	visibility: hidden !important;
+	opacity: 0 !important;
+	transition: visibility 0s 0.25s, opacity 0.25s ease !important;
+}
+
+.center-absolute {
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%, -50%);
+}
+
+.error {
+	border: 1.5px solid red;
+}
+
+.gradient:hover {
+	background: #9eca59;
+	background: linear-gradient(to right, #9eca59 21%, #61b378 50%, #4f9a92 75%, #3d81ac 100%);
+	background-clip: text;
+	color: transparent;
+}
+
+.xxs {
+	font-size: 11px;
+}
+
+.dataFont {
+	color: #a7a7a7;
+	font-size: 13px;
+}
+
+.index {
+	z-index: 1000;
+}
+
+.sidebar {
+	grid-area: sidebar;
+	-webkit-transition: all 0.5s;
+	transition: all 0.5s;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+	display: none;
+}
+
+.swal-button {
+	background-color: #61b378;
+}
+
+svg {
+	width: auto !important;
+}

@@ -1,0 +1,161 @@
+{
+  "barangay": [
+    {
+      "id": "38",
+      "name": "Gogon",
+      "bio": " Lorem Ipsum",
+      "logo": "http://localhost:3001/static/media/gogonlogo.0d177f152b99b8e402be888b080fc7f3.svg",
+      "sanggunian": [
+        {
+          "id": 1,
+          "name": "Severo Eddie Talon Costales",
+          "position": "Baranggay Chairman",
+          "availability": true
+        },
+        {
+          "id": 2,
+          "name": "jonah garcia Galit Olarte",
+          "position": "Baranggay Secretary",
+          "availability": true
+        },
+        {
+          "id": 3,
+          "name": "Devonte Cason Tawan",
+          "position": "Baranggay Treasurer",
+          "availability": false
+        },
+        {
+          "id": 4,
+          "name": "Juan Dela Cruz",
+          "position": "Baranggay Tanod",
+          "availability": true
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Sagmin",
+      "bio": " Lorem Ipsum Sagmin",
+      "logo": "http://bdp.bgas-phil.net/home_images/1227/122715541753172627.jpeg?1554175331",
+      "sanggunian": [
+        {
+          "id": 1,
+          "name": "Juan Dela Cruz",
+          "position": "Baranggay Chairman",
+          "availability": true
+        },
+        {
+          "id": 2,
+          "name": "Leonor Custodio",
+          "position": "Baranggay Secretary",
+          "availability": true
+        },
+        {
+          "id": 3,
+          "name": "Ding Ang Bato",
+          "position": "Baranggay Treasurer",
+          "availability": false
+        },
+        {
+          "id": 4,
+          "name": "Dora The Explorer",
+          "position": "Baranggay Tanod",
+          "availability": true
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "name": "Rizal",
+      "bio": "To enhance the right of the people in to a balanced ecology and to promote sustainable environment.",
+      "logo": "http://localhost:3001/static/media/rizalLogo.8febca5d4d979e8c81d68c58c3885567.svg",
+      "sanggunian": [
+        {
+          "id": 1,
+          "name": "Nick Espanola",
+          "position": "Baranggay Chairman",
+          "availability": true
+        },
+        {
+          "id": 2,
+          "name": "Kevin Abril",
+          "position": "Baranggay Secretary",
+          "availability": true
+        },
+        {
+          "id": 3,
+          "name": "Lance Herschel",
+          "position": "Baranggay Treasurer",
+          "availability": false
+        },
+        {
+          "id": 4,
+          "name": "Jene Robert Belgica",
+          "position": "Baranggay Tanod",
+          "availability": true
+        }
+      ]
+    }
+  ],
+  "post": [
+    {
+      "id": 1,
+      "userId": "1",
+      "timestamp": 7,
+      "title": "Lorem Ipsum",
+      "imageUrl": "https://picsum.photos/id/1/200/300",
+      "baranggay": "Brgy 38 - Gogon"
+    },
+    {
+      "id": 2,
+      "userId": "2",
+      "timestamp": 10,
+      "title": "welcome to the family!",
+      "imageUrl": "https://picsum.photos/id/237/536/354",
+      "baranggay": "Brgy 38 - Gogon"
+    },
+    {
+      "id": 3,
+      "userId": "1",
+      "timestamp": 46,
+      "title": "Coming Soon!!",
+      "imageUrl": "https://picsum.photos/id/1060/590/354?blur=2",
+      "baranggay": "Brgy 38 - Gogon"
+    },
+    {
+      "id": 4,
+      "userId": "2",
+      "timestamp": 7,
+      "title": "Lorem Ipsum",
+      "imageUrl": "https://picsum.photos/id/1/200/300",
+      "baranggay": "Brgy 38 - Gogon"
+    }
+  ],
+  "accounts": [
+    {
+      "id": 1,
+      "email": "dan@gmail.com",
+      "password": "123"
+    },
+    {
+      "id": 2,
+      "email": "fury@gmail.com",
+      "password": "goodBoy"
+    },
+    {
+      "email": "dan",
+      "password": "",
+      "id": 3
+    },
+    {
+      "email": "dan",
+      "password": "",
+      "id": 4
+    },
+    {
+      "email": "dan@gmail.com",
+      "password": "123",
+      "id": 5
+    }
+  ]
+}
